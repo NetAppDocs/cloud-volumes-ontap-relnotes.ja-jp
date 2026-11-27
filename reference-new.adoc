@@ -29,6 +29,17 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-19-1p3hf1-2-november-2026]]
+== 9.19.1P3HF1 （2026年11月2日）
+
+すべてのクラウドプロバイダーのCloud Volumes ONTAPで、9.19.1P3HF1パッチが利用可能になりました。このパッチは、9.19.1向けのONTAPホットフィックスと互換性があります。
+
+Cloud Volumes ONTAPシステムの場合、Consoleでこのホットフィックスへのアップグレードを求められることがあります。ただし、このホットフィックスがサポートされるのは、Consoleエージェントのバージョンが4.12.0以降の場合のみです。Consoleエージェントのバージョンが4.12.0より前の場合は、プロンプトを無視してください。
+
+link:https://docs.netapp.com/us-en/console-setup-admin/whats-new.html#console-agent-4-12-0["Console エージェント 4.12.0"^]
+
+
+
 [[9-19-1-ga]]
 == 9.19.1 GA
 
